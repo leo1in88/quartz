@@ -1,6 +1,6 @@
 # Bản tin sáng 2026-12-01
 
-*Tổng hợp lúc 08:15 ngày 01/12/2026 (+07) — Phần 1–2 do AGY (Gemini 4 Neon, Medium) tự tìm & đọc trang gốc; Phần 3–4 qua OpenCLI v2.0.2 (adapter public, headless).*
+*Tổng hợp lúc 08:10 ngày 01/12/2026 (+07) — Phần 1–2 do AGY (Gemini 4 Neon, Medium) tự tìm & đọc trang gốc; Phần 3–4 qua OpenCLI v2.0.2 (adapter public, headless).*
 
 ---
 

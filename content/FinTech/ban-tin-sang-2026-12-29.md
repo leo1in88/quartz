@@ -1,6 +1,6 @@
 # Bản tin sáng 2026-12-29
 
-> Bản tin tổng hợp 4 phần: Tech/AI (AGY · Gemini 4 Hydrogen Medium), XDA trending (AGY), Hacker News theo chủ đề (Algolia scan 24h), GitHub trending (opencli, đã lọc trùng 3 ngày).
+> Bản tin tổng hợp 4 phần: Tech/AI (AGY · Gemini 4 Hydrogen Medium), XDA trending (AGY timeout → 5 bài gốc trang chủ XDA qua web_extract), Hacker News theo chủ đề (Algolia scan 24h), GitHub trending (opencli, đã lọc trùng 3 ngày).
 
 ## Phần 1 — Tin Công nghệ & AI
 
